@@ -37,6 +37,3 @@ Copyright (c) 2026 Zeyad Salem, all rights reserved:
 
 Third-party code in vendor/ keeps its own license:
   - pixelfx: MIT, see vendor/pixelfx/LICENSE and vendor/pixelfx/NOTICE.md
-  - jQuery 3.7.1: MIT, (c) OpenJS Foundation and other contributors
-  - Glisse.js 1.1.1 by Victor Coulon: published without a license file;
-    included as-is with credit, and not relicensed here
