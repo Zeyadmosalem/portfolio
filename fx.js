@@ -51,7 +51,7 @@ const spawn = (mod, clientX, clientY, opts) => {
 // hit spark where the cursor comes in; aim the long ray in the direction it was moving
 let lastX = 0, lastY = 0, lastSpark = 0;
 addEventListener('pointermove', (e) => { lastX = e.clientX; lastY = e.clientY; }, { passive: true });
-document.querySelectorAll('.pill, .work__link, .shot').forEach((el) => {
+document.querySelectorAll('.btn, .tile, .thumbs button, .browser__shot, .contact__email').forEach((el) => {
   el.addEventListener('pointerenter', (e) => {
     const now = performance.now();
     if (now - lastSpark < 120 || e.pointerType === 'touch') return;

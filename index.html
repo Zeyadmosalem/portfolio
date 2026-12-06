@@ -4,70 +4,76 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Zeyad M. Salem · Full-Stack Developer</title>
-  <meta name="description" content="Zeyad M. Salem, full-stack developer. Business web apps for Egyptian and Arabic-market companies: ETA e-invoicing, accounting tools and Arabic PDF data extraction, backed by 3,500+ automated tests in CI." />
-  <meta name="theme-color" content="#0b0505" />
+  <meta name="description" content="Zeyad M. Salem, full-stack developer. Secure, well-tested business web apps for Egyptian and Arabic-market companies: ETA e-invoicing, accounting tools and bilingual apps, backed by 3,500+ automated tests in CI." />
+  <meta name="theme-color" content="#0a0606" />
   <meta property="og:title" content="Zeyad M. Salem · Full-Stack Developer" />
-  <meta property="og:description" content="Business web apps for Egyptian companies: ETA e-invoicing, accounting tools and Arabic PDFs to clean data. React, Postgres, Django, 3,500+ tests in CI." />
+  <meta property="og:description" content="Business web apps for Egyptian companies, end to end. React, Postgres, Django, 3,500+ tests in CI. Open the live demos." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Silkscreen&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="vendor/glisse/glisse.css" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Silkscreen&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
   <header class="nav">
-    <div class="wrap nav__inner">
+    <div class="nav__bar">
       <a class="brand" href="#top" aria-label="Zeyad M. Salem, back to top">
         <img class="px" src="assets/skull-px.png" alt="" width="28" height="28" />
         <span>Zeyad Salem</span>
       </a>
-      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
       <nav id="nav-links" class="nav__links" aria-label="Main">
         <a href="#work">Work</a>
-        <a href="#apps">Demos</a>
         <a href="#projects">Projects</a>
-        <a href="#approach">How I build</a>
+        <a href="#approach">Process</a>
         <a href="#about">About</a>
-        <a href="#contact" class="pill pill--dark">Contact</a>
       </nav>
+      <a href="#contact" class="btn btn--sm btn--red nav__cta">Hire me</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </header>
 
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
-      <canvas class="field" aria-hidden="true"></canvas>
-      <div class="wrap hero__grid"><div class="hero__inner">
-        <p class="label">Full-stack developer · React · Postgres · Django</p>
-        <h1>I build business apps for Egyptian companies, end to end.</h1>
-        <p class="lead">ETA e-invoicing, accounting back offices and client portals, and pipelines that turn Arabic and English PDFs into clean, checked data. I enforce access in the database, keep sensitive logic on the server, and run every test in CI before anything ships.</p>
-        <div class="actions">
-          <a class="pill pill--dark" href="#work">See the work <span class="arrow" aria-hidden="true">→</span></a>
-          <a class="pill" href="#contact">Get in touch</a>
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span>Available · remote or Egypt · 30 h/week</p>
+          <h1 class="hero__title">
+            <span class="line"><span>Business apps,</span></span>
+            <span class="line"><span>built end to end</span></span>
+            <span class="line"><span><em>and tested</em> to hold.</span></span>
+          </h1>
+          <p class="lead">I'm Zeyad, a full-stack developer in Alexandria. I build web apps for Egyptian and Arabic-market companies: ETA e-invoicing, accounting back offices, client portals and bilingual right-to-left interfaces, with access enforced in the database and every test passing in CI before anything ships.</p>
+          <div class="actions">
+            <a class="btn btn--red" href="#work">See the work <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="demos/nc-spark/" target="_blank" rel="noopener">Open a live demo <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="stack" aria-label="Main stack">
+            <li>React</li><li>TypeScript</li><li>Postgres</li><li>Supabase</li><li>Django</li><li>Cloudflare</li>
+          </ul>
         </div>
-        <p class="status"><span class="status__dot" aria-hidden="true"></span>Available for remote freelance and part-time work, up to 30 hours a week</p>
-      </div>
-      <div class="altar" aria-hidden="true">
-        <canvas class="altar__fx"></canvas>
-        <img class="altar__skull px" src="assets/skull-px.png" alt="" width="32" height="32" />
-      </div>
-      </div>
-    </section>
 
-    <!-- NUMBERS -->
-    <section class="numbers" aria-label="At a glance">
+        <div class="altar" aria-hidden="true">
+          <div class="altar__halo"></div>
+          <canvas class="altar__fx"></canvas>
+          <canvas class="altar__skull"></canvas>
+          <p class="altar__hint">move your cursor over the skull</p>
+        </div>
+      </div>
+
       <div class="wrap">
-        <dl class="numbers__grid">
-          <div><dd>2</dd><dt>client projects for Egyptian businesses</dt></div>
-          <div><dd>5</dd><dt>daily users on Samboza since Sep 2026</dt></div>
-          <div><dd>3,500+</dd><dt>automated tests running in CI</dt></div>
-          <div><dd>89</dd><dt>database migrations shipped</dt></div>
+        <dl class="numbers">
+          <div><dd data-count="3500" data-suffix="+">3,500+</dd><dt>automated tests in CI</dt></div>
+          <div><dd data-count="89">89</dd><dt>database migrations shipped</dt></div>
+          <div><dd data-count="5">5</dd><dt>daily users on Samboza since Sep 2026</dt></div>
+          <div><dd data-count="4">4</dd><dt>live demos you can open right now</dt></div>
         </dl>
       </div>
     </section>
@@ -75,122 +81,122 @@
     <!-- WORK -->
     <section id="work" class="section">
       <div class="wrap">
-        <header class="section__head">
-          <p class="label">Selected work</p>
-          <h2>Apps I built, from database to deploy</h2>
-          <p class="section__sub">The first two are client projects in private repositories, so they link to a walkthrough instead of the code.</p>
+        <header class="head">
+          <p class="label">01 / Selected work</p>
+          <h2>Apps I built, from the database to the deploy.</h2>
         </header>
 
-        <ol class="work">
-          <li class="work__item">
-            <a class="work__link" href="mailto:zeyadmosalem@gmail.com?subject=E-invoicing%20system%20walkthrough">
-              <span class="work__index">01</span>
-              <div class="work__main">
-                <h3>Accounting &amp; e-invoicing system <span class="tag">Client project</span></h3>
-                <p class="work__claim">A back office and client portal for an Egyptian accounting and tax firm.</p>
-                <p class="work__body">Accountants keep the general ledger, financial statements, VAT returns, payroll and company formation work; the firm's clients sign in to issue e-invoices and track their filings. It integrates with the Egyptian Tax Authority (ETA) to submit, sync, cancel and reject e-invoices and receipts, and builds VAT sheets in ETA's official format. Per-department staff permissions, two-factor sign-in and a full audit log. About 600 tests in CI; co-developed with one other engineer.</p>
-                <p class="work__meta">Python · Django · PostgreSQL · ETA e-invoicing API · Arabic RTL interface</p>
+        <div class="cases">
+          <!-- NC Spark -->
+          <article class="case glow">
+            <div class="case__visual">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>nc-spark · trainee dashboard</span></div>
+                <button class="browser__shot" type="button" data-lightbox="ncspark" data-index="0" aria-label="Enlarge NC Spark screenshots">
+                  <img src="assets/apps/nc-spark-dashboard.webp" alt="NC Spark trainee dashboard" width="1200" height="750" loading="lazy" />
+                </button>
               </div>
-              <span class="work__go">Ask for a walkthrough <span class="arrow" aria-hidden="true">→</span></span>
-            </a>
-          </li>
-          <li class="work__item">
-            <a class="work__link" href="mailto:zeyadmosalem@gmail.com?subject=Extraction%20pipeline%20walkthrough">
-              <span class="work__index">02</span>
-              <div class="work__main">
-                <h3>Financial statements pipeline <span class="tag">Client project</span></h3>
-                <p class="work__claim">Turns listed companies' annual reports into data a financial platform can import.</p>
-                <p class="work__body">It finds and downloads companies' annual reports, locates the balance sheet, income statement and cash flow pages, reads them from the PDF text layer with an OCR fallback for scans (Arabic-Indic digits included), maps every printed line to the platform's codes, and checks the totals add up before anything is staged for human review. Built to the client's brief so it moves into their backend without a rewrite. About 100 tests, including a hand-checked gold set of real filings.</p>
-                <p class="work__meta">Python · Pydantic · pdfplumber · Tesseract OCR · PostgreSQL</p>
+              <div class="thumbs">
+                <button type="button" data-lightbox="ncspark" data-index="1"><img src="assets/apps/nc-spark-course-builder.webp" alt="NC Spark course builder" width="1200" height="750" loading="lazy" /></button>
+                <button type="button" data-lightbox="ncspark" data-index="2"><img src="assets/apps/nc-spark-dashboard-dark.webp" alt="NC Spark dashboard in dark mode" width="1200" height="750" loading="lazy" /></button>
               </div>
-              <span class="work__go">Ask for a walkthrough <span class="arrow" aria-hidden="true">→</span></span>
-            </a>
-          </li>
-          <li class="work__item">
-            <a class="work__link" href="demos/nc-spark/" target="_blank" rel="noopener">
-              <span class="work__index">03</span>
-              <div class="work__main">
-                <h3>NC Spark</h3>
-                <p class="work__claim">A role-based training platform with four portals and server-side grading.</p>
-                <p class="work__body">Trainee, trainer, supervisor and admin portals with seven activity types, all authored in the browser. Quizzes are graded in Edge Functions against an answer key no browser role can read, and column grants, row-level security and triggers block privilege escalation. A Cloudflare Worker gates the site, throttles sign-ins and sets security headers. 1,828 tests at 91% coverage, including red-team suites.</p>
-                <p class="work__meta">React 19 · Vite · Supabase / Postgres 17 · Edge Functions · TanStack Query · Cloudflare Workers · Vitest</p>
-              </div>
-              <span class="work__go">Live demo <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-          </li>
-          <li class="work__item">
-            <a class="work__link" href="demos/samboza/" target="_blank" rel="noopener">
-              <span class="work__index">04</span>
-              <div class="work__main">
-                <h3>Samboza <span class="tag">In production</span></h3>
-                <p class="work__claim">A bilingual Arabic/English finance app, used daily since September 2026.</p>
-                <p class="work__body">An installable PWA with a full right-to-left layout, a double-entry ledger with an audit trail, offline writes through an idempotent outbox, and Excel export. I ran the whole cycle: user interviews, data model, security review, tests and deploy. Postgres row-level security enforces access across four roles, proven by 532 pgTAP tests plus 578 front-end tests in CI.</p>
-                <p class="work__meta">React 19 · TypeScript · Vite · Supabase / Postgres · Cloudflare Workers · GitHub Actions</p>
-              </div>
-              <span class="work__go">Live demo <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-          </li>
-          <li class="work__item">
-            <a class="work__link" href="https://github.com/AbdelrahmanAboegela/beyond-seen-mistakes/commits?author=Zeyadmosalem" target="_blank" rel="noopener">
-              <span class="work__index">05</span>
-              <div class="work__main">
-                <h3>Beyond Seen Mistakes</h3>
-                <p class="work__claim">The test suite and CI for a published research pipeline.</p>
-                <p class="work__body">Data-loader, split-protocol, training edge-case and reproduction tests. I made the reproduction checks compare results numerically instead of bit-for-bit, so they pass on every machine.</p>
-                <p class="work__meta">Python · pytest · GitHub Actions</p>
-              </div>
-              <span class="work__go">My commits <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- APPS -->
-    <section id="apps" class="section section--tint">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="label">Live demos</p>
-          <h2>Open them and look around</h2>
-          <p class="section__sub">The real apps, running on made-up data in your browser. Pick a role from the bar at the bottom and click through. Nothing you do reaches a real server, and the live versions stay private.</p>
-        </header>
-
-        <div class="apps">
-          <article class="app">
-            <div class="app__shot app__gallery">
-              <img class="shot shot--main" src="assets/apps/nc-spark-dashboard.webp" data-glisse-big="assets/apps/nc-spark-dashboard.webp" rel="ncspark" title="Trainee dashboard" alt="NC Spark trainee dashboard" width="1200" height="750" loading="lazy" />
-              <div class="shot__row">
-                <img class="shot" src="assets/apps/nc-spark-course-builder.webp" data-glisse-big="assets/apps/nc-spark-course-builder.webp" rel="ncspark" title="Course builder" alt="NC Spark course builder" width="1200" height="750" loading="lazy" />
-                <img class="shot" src="assets/apps/nc-spark-dashboard-dark.webp" data-glisse-big="assets/apps/nc-spark-dashboard-dark.webp" rel="ncspark" title="Dashboard in dark mode" alt="NC Spark dashboard in dark mode" width="1200" height="750" loading="lazy" />
-              </div>
-              <span class="shot__hint">Click to enlarge</span>
             </div>
-            <div class="app__body">
-              <div class="app__title">
-                <h3>NC Spark</h3>
-                <span class="tag tag--live">Demo</span>
-              </div>
-              <p>Compliance training with four portals. Sign in as a trainee and take a quiz, then switch to the trainer and mark it. Quizzes are graded by the app's own server code, running in your browser against demo data.</p>
+            <div class="case__body">
+              <p class="case__meta"><span class="tag tag--live">Live demo</span><span>Training platform</span></p>
+              <h3>NC Spark</h3>
+              <p class="case__claim">A role-based training platform with four portals and server-side grading.</p>
+              <p>Trainee, trainer, supervisor and admin portals with seven activity types, all authored in the browser. Quizzes are graded in Edge Functions against an answer key no browser role can read, and column grants, row-level security and triggers block privilege escalation. A Cloudflare Worker gates the site, throttles sign-ins and sets security headers.</p>
+              <ul class="facts-row">
+                <li><b>1,828</b> tests</li><li><b>91%</b> coverage</li><li><b>4</b> portals</li>
+              </ul>
+              <p class="techs">React 19 · Vite · Supabase / Postgres 17 · Edge Functions · TanStack Query · Cloudflare Workers · Vitest</p>
               <div class="actions">
-                <a class="pill pill--dark" href="demos/nc-spark/" target="_blank" rel="noopener">Try the demo <span class="arrow" aria-hidden="true">↗</span></a>
-                <a class="pill" href="https://github.com/Zeyadmosalem/nc-spark" target="_blank" rel="noopener">Code</a>
+                <a class="btn btn--red" href="demos/nc-spark/" target="_blank" rel="noopener">Try the demo <span class="arrow" aria-hidden="true">↗</span></a>
+                <a class="btn btn--ghost" href="https://github.com/Zeyadmosalem/nc-spark" target="_blank" rel="noopener">Code</a>
               </div>
             </div>
           </article>
 
-          <article class="app">
-            <div class="app__shot app__gallery">
-              <img class="shot shot--main" src="assets/apps/samboza-dashboard.webp" data-glisse-big="assets/apps/samboza-dashboard.webp" rel="samboza" title="Admin dashboard, demo family" alt="Samboza dashboard with a made-up family's figures" width="1200" height="750" loading="lazy" />
-              <span class="shot__hint">Click to enlarge</span>
-            </div>
-            <div class="app__body">
-              <div class="app__title">
-                <h3>Samboza</h3>
-                <span class="tag tag--live">Demo</span>
+          <!-- Samboza -->
+          <article class="case case--flip glow">
+            <div class="case__visual">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>samboza · demo family</span></div>
+                <button class="browser__shot" type="button" data-lightbox="samboza" data-index="0" aria-label="Enlarge the Samboza screenshot">
+                  <img src="assets/apps/samboza-dashboard.webp" alt="Samboza dashboard with a made-up family's figures" width="1200" height="750" loading="lazy" />
+                </button>
               </div>
-              <p>The family finance app, with a made-up family. Be the admin, a member with a private book, or the driver, and watch Postgres row-level security decide what each one sees. The real database rules run in your browser; the family's own app and data stay private. The first visit takes up to a minute while it builds the database.</p>
+            </div>
+            <div class="case__body">
+              <p class="case__meta"><span class="tag tag--live">Live demo</span><span class="tag">In production</span></p>
+              <h3>Samboza</h3>
+              <p class="case__claim">A bilingual Arabic/English finance app, used daily since September 2026.</p>
+              <p>An installable PWA with a full right-to-left layout, a double-entry ledger with an audit trail, offline writes through an idempotent outbox, and Excel export. I ran the whole cycle: user interviews, data model, security review, tests and deploy. The demo runs the real database rules in your browser on a made-up family; the first visit takes up to a minute while it builds the database.</p>
+              <ul class="facts-row">
+                <li><b>532</b> pgTAP tests</li><li><b>578</b> front-end tests</li><li><b>4</b> roles under RLS</li>
+              </ul>
+              <p class="techs">React 19 · TypeScript · Vite · Supabase / Postgres · Cloudflare Workers · GitHub Actions</p>
               <div class="actions">
-                <a class="pill pill--dark" href="demos/samboza/" target="_blank" rel="noopener">Try the demo <span class="arrow" aria-hidden="true">↗</span></a>
+                <a class="btn btn--red" href="demos/samboza/" target="_blank" rel="noopener">Try the demo <span class="arrow" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Accounting system -->
+          <article class="case glow">
+            <div class="case__visual">
+              <div class="mock" aria-hidden="true">
+                <div class="mock__head">
+                  <span class="mock__title">E-invoices</span>
+                  <span class="mock__pill">ETA · synced</span>
+                </div>
+                <div class="mock__row"><span>INV-0142</span><span>Submitted</span><b class="ok">Valid</b></div>
+                <div class="mock__row"><span>INV-0141</span><span>Submitted</span><b class="ok">Valid</b></div>
+                <div class="mock__row"><span>RCPT-0388</span><span>Receipt</span><b class="ok">Valid</b></div>
+                <div class="mock__row"><span>INV-0139</span><span>Cancel request</span><b class="warn">Pending</b></div>
+                <div class="mock__row"><span>INV-0137</span><span>Submitted</span><b class="bad">Rejected</b></div>
+                <div class="mock__foot">
+                  <div><small>VAT sheet</small><strong>ETA format</strong></div>
+                  <div><small>Sign-in</small><strong>2FA</strong></div>
+                  <div><small>Audit log</small><strong>Every change</strong></div>
+                </div>
+              </div>
+              <p class="mock__note">Illustration. The client's app and data stay private.</p>
+            </div>
+            <div class="case__body">
+              <p class="case__meta"><span class="tag">Client project</span><span>Private repository</span></p>
+              <h3>Accounting &amp; e-invoicing system</h3>
+              <p class="case__claim">A back office and client portal for an Egyptian accounting and tax firm.</p>
+              <p>Accountants keep the general ledger, financial statements, VAT returns, payroll and company formation work; the firm's clients sign in to issue e-invoices and track their filings. It integrates with the Egyptian Tax Authority (ETA) to submit, sync, cancel and reject e-invoices and receipts, and builds VAT sheets in ETA's official format. Co-developed with one other engineer.</p>
+              <ul class="facts-row">
+                <li><b>~600</b> tests</li><li><b>ETA</b> API</li><li><b>RTL</b> Arabic UI</li>
+              </ul>
+              <p class="techs">Python · Django · PostgreSQL · ETA e-invoicing API · Arabic RTL interface</p>
+              <div class="actions">
+                <a class="btn btn--ghost" href="mailto:zeyadmosalem@gmail.com?subject=E-invoicing%20system%20walkthrough">Ask for a walkthrough <span class="arrow" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Beyond Seen Mistakes -->
+          <article class="case case--flip case--small glow">
+            <div class="case__visual">
+              <pre class="term" aria-hidden="true"><span class="c">$ pytest</span>
+data loaders ............ <span class="g">ok</span>
+split protocol .......... <span class="g">ok</span>
+training edge cases ..... <span class="g">ok</span>
+reproduction ............ <span class="g">ok</span>
+<span class="c"># compares results numerically,
+# so it passes on every machine</span></pre>
+            </div>
+            <div class="case__body">
+              <p class="case__meta"><span class="tag">Open source</span><span>Research pipeline</span></p>
+              <h3>Beyond Seen Mistakes</h3>
+              <p class="case__claim">The test suite and CI for a published research pipeline.</p>
+              <p>Data-loader, split-protocol, training edge-case and reproduction tests. I made the reproduction checks compare results numerically instead of bit-for-bit, so they pass on every machine.</p>
+              <p class="techs">Python · pytest · GitHub Actions</p>
+              <div class="actions">
+                <a class="btn btn--ghost" href="https://github.com/AbdelrahmanAboegela/beyond-seen-mistakes/commits?author=Zeyadmosalem" target="_blank" rel="noopener">My commits <span class="arrow" aria-hidden="true">↗</span></a>
               </div>
             </div>
           </article>
@@ -199,183 +205,166 @@
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects" class="section">
+    <section id="projects" class="section section--alt">
       <div class="wrap">
-        <header class="section__head">
-          <p class="label">More projects</p>
-          <h2>Side projects and coursework</h2>
-          <p class="section__sub">Smaller things I built to learn, most of them playable or usable right here.</p>
+        <header class="head head--row">
+          <div>
+            <p class="label">02 / More projects</p>
+            <h2>Side projects and coursework.</h2>
+          </div>
+          <p class="head__sub">Smaller things I built to learn, most of them playable or usable right here.</p>
         </header>
 
-        <div class="projects">
-          <article class="project">
-            <img class="project__shot" src="assets/apps/gpa-manager.webp" alt="E-JUST GPA Manager semester page with sample marks" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
+        <div class="bento">
+          <a class="tile tile--wide glow" href="demos/gpa-manager/" target="_blank" rel="noopener">
+            <div class="tile__img"><img src="assets/apps/gpa-manager.webp" alt="E-JUST GPA Manager semester page with sample marks" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
               <h3>E-JUST GPA Manager <span class="tag">In progress</span></h3>
               <p>A GPA and degree planner for E-JUST students: weighted marks, the CSC study plan and "what do I need on the final" answers. Local-first, with a tested TypeScript engine.</p>
-              <p class="project__meta">Next.js · React · TypeScript · Vitest</p>
-              <div class="actions">
-                <a class="pill pill--dark" href="demos/gpa-manager/" target="_blank" rel="noopener">Try it <span class="arrow" aria-hidden="true">↗</span></a>
-                <a class="pill" href="https://github.com/Zeyadmosalem/ejust-gpa-manager" target="_blank" rel="noopener">Code</a>
-              </div>
+              <p class="techs">Next.js · React · TypeScript · Vitest</p>
+              <span class="tile__go">Try it ↗</span>
             </div>
-          </article>
+          </a>
 
-          <article class="project">
-            <img class="project__shot" src="assets/apps/expedition.webp" alt="Expedition: an isometric pixel-art alien shooter" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
+          <a class="tile glow" href="demos/expedition/" target="_blank" rel="noopener">
+            <div class="tile__img"><img src="assets/apps/expedition.webp" alt="Expedition: an isometric pixel-art alien shooter" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
               <h3>Expedition</h3>
-              <p>An isometric pixel-art shooter. Every map is built by a constraint solver, and the aliens hunt you with BFS, Greedy search and A*.</p>
-              <p class="project__meta">Python · pygame-ce · pytest</p>
-              <div class="actions">
-                <a class="pill pill--dark" href="demos/expedition/" target="_blank" rel="noopener">Play in the browser <span class="arrow" aria-hidden="true">↗</span></a>
-                <a class="pill" href="https://github.com/Zeyadmosalem/Expedition" target="_blank" rel="noopener">Code</a>
-              </div>
+              <p>An isometric pixel-art shooter. Maps come from a constraint solver; aliens hunt you with BFS, Greedy search and A*.</p>
+              <p class="techs">Python · pygame-ce · pytest</p>
+              <span class="tile__go">Play in the browser ↗</span>
             </div>
-          </article>
+          </a>
 
-          <article class="project">
-            <img class="project__shot project__shot--svg" src="https://raw.githubusercontent.com/Zeyadmosalem/expedition-contrib/output/expedition-contrib-dark.svg" alt="A pixel skull hero hopping across a GitHub contribution calendar" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
-              <h3>expedition-contrib</h3>
-              <p>My GitHub contribution calendar as an animated isometric platformer. A daily GitHub Action redraws it; pure CSS animation, so it plays inside GitHub's image sandbox.</p>
-              <p class="project__meta">Python · SVG · GitHub Actions</p>
-              <div class="actions">
-                <a class="pill" href="https://github.com/Zeyadmosalem/expedition-contrib" target="_blank" rel="noopener">Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project__shot" src="assets/apps/cafe.webp" alt="Cafe website home page" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
-              <h3>Cafe website</h3>
-              <p>A static cafe site with a mood-based drink recommender and a small game, in plain HTML, CSS and JavaScript.</p>
-              <p class="project__meta">HTML · CSS · JavaScript</p>
-              <div class="actions">
-                <a class="pill pill--dark" href="https://zeyadmosalem.github.io/Cafe-Website-Project/" target="_blank" rel="noopener">Visit the site <span class="arrow" aria-hidden="true">↗</span></a>
-                <a class="pill" href="https://github.com/Zeyadmosalem/Cafe-Website-Project" target="_blank" rel="noopener">Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project__shot" src="assets/apps/arabic-doc-qa.webp" alt="Arabic question answered with page citations" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
+          <a class="tile glow" href="https://arabic-doc-qa.vercel.app" target="_blank" rel="noopener">
+            <div class="tile__img"><img src="assets/apps/arabic-doc-qa.webp" alt="Arabic question answered with page citations" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
               <h3>arabic-doc-qa</h3>
-              <p>Ask a PDF a question in Arabic or English and get an answer with page citations. FastAPI back end, React front end with a right-to-left interface.</p>
-              <p class="project__meta">Python · FastAPI · Qdrant · React</p>
-              <div class="actions">
-                <a class="pill pill--dark" href="https://arabic-doc-qa.vercel.app" target="_blank" rel="noopener">Try it <span class="arrow" aria-hidden="true">↗</span></a>
-                <a class="pill" href="https://github.com/Zeyadmosalem/arabic-doc-qa" target="_blank" rel="noopener">Code</a>
-              </div>
+              <p>Ask a PDF a question in Arabic or English and get an answer with page citations.</p>
+              <p class="techs">Python · FastAPI · Qdrant · React</p>
+              <span class="tile__go">Try it ↗</span>
             </div>
-          </article>
+          </a>
 
-          <article class="project">
-            <img class="project__shot" src="assets/apps/neuroforge.webp" alt="NEUROFORGE: four search agents playing the same level" width="1200" height="750" loading="lazy" />
-            <div class="project__body">
-              <h3>NEUROFORGE <span class="tag">Course project</span></h3>
-              <p>A neon platformer where BFS, DFS, A* and Greedy agents race on levels generated by a constraint solver. Expedition started as one of its modes.</p>
-              <p class="project__meta">Python · pygame · NumPy</p>
-              <div class="actions">
-                <a class="pill" href="https://github.com/Zeyadmosalem/NEUROFORGE" target="_blank" rel="noopener">Code</a>
-              </div>
+          <a class="tile glow" href="https://zeyadmosalem.github.io/Cafe-Website-Project/" target="_blank" rel="noopener">
+            <div class="tile__img"><img src="assets/apps/cafe.webp" alt="Cafe website home page" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
+              <h3>Cafe website</h3>
+              <p>A static cafe site with a mood-based drink recommender and a small game.</p>
+              <p class="techs">HTML · CSS · JavaScript</p>
+              <span class="tile__go">Visit the site ↗</span>
             </div>
-          </article>
+          </a>
+
+          <a class="tile glow" href="https://github.com/Zeyadmosalem/NEUROFORGE" target="_blank" rel="noopener">
+            <div class="tile__img"><img src="assets/apps/neuroforge.webp" alt="NEUROFORGE: four search agents playing the same level" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
+              <h3>NEUROFORGE <span class="tag">Course project</span></h3>
+              <p>A neon platformer where BFS, DFS, A* and Greedy agents race on generated levels.</p>
+              <p class="techs">Python · pygame · NumPy</p>
+              <span class="tile__go">Code ↗</span>
+            </div>
+          </a>
+
+          <a class="tile tile--wide tile--rev tile--full glow" href="https://github.com/Zeyadmosalem/expedition-contrib" target="_blank" rel="noopener">
+            <div class="tile__img tile__img--svg"><img src="https://raw.githubusercontent.com/Zeyadmosalem/expedition-contrib/output/expedition-contrib-dark.svg" alt="A pixel skull hero hopping across a GitHub contribution calendar" width="1200" height="750" loading="lazy" /></div>
+            <div class="tile__body">
+              <h3>expedition-contrib</h3>
+              <p>My GitHub contribution calendar as an animated isometric platformer, redrawn daily by a GitHub Action.</p>
+              <p class="techs">Python · SVG · GitHub Actions</p>
+              <span class="tile__go">Code ↗</span>
+            </div>
+          </a>
+
         </div>
       </div>
     </section>
 
     <!-- APPROACH -->
-    <section id="approach" class="section section--tint">
-      <div class="wrap split">
-        <header class="section__head">
-          <p class="label">How I build</p>
-          <h2>Every layer, end to end</h2>
+    <section id="approach" class="section">
+      <div class="wrap">
+        <header class="head">
+          <p class="label">03 / How I build</p>
+          <h2>Every layer, end to end.</h2>
         </header>
         <ol class="steps">
-          <li><span>Requirements</span><p>I talk to the people who will use the app and turn what they need into a data model and a plan.</p></li>
-          <li><span>Database</span><p>Postgres schema, migrations and row-level security, so each role reads and writes exactly the rows it should.</p></li>
-          <li><span>Server and integrations</span><p>Sensitive logic stays on the server, in Django, Edge Functions or Cloudflare Workers, along with integrations like the ETA e-invoicing API.</p></li>
-          <li><span>Data</span><p>Python pipelines that read Arabic and English PDFs, map them to a clean schema and check the numbers before anything is imported.</p></li>
-          <li><span>Interface</span><p>React and TypeScript interfaces in Arabic and English, right-to-left included, that work offline as installable PWAs.</p></li>
-          <li><span>Test and ship</span><p>Automated tests at every layer run in GitHub Actions, and the deploy is blocked until everything passes.</p></li>
+          <li class="glow"><span class="steps__n">01</span><h3>Requirements</h3><p>I talk to the people who will use the app and turn what they need into a data model and a plan.</p></li>
+          <li class="glow"><span class="steps__n">02</span><h3>Database</h3><p>Postgres schema, migrations and row-level security, so each role reads and writes exactly the rows it should.</p></li>
+          <li class="glow"><span class="steps__n">03</span><h3>Server &amp; integrations</h3><p>Sensitive logic stays on the server, in Django, Edge Functions or Cloudflare Workers, with integrations like the ETA e-invoicing API.</p></li>
+          <li class="glow"><span class="steps__n">04</span><h3>Data</h3><p>Python that reads Arabic and English documents, maps them to a clean schema and checks the numbers before anything is imported.</p></li>
+          <li class="glow"><span class="steps__n">05</span><h3>Interface</h3><p>React and TypeScript in Arabic and English, right-to-left included, working offline as installable PWAs.</p></li>
+          <li class="glow"><span class="steps__n">06</span><h3>Test &amp; ship</h3><p>Automated tests at every layer run in GitHub Actions, and the deploy is blocked until everything passes.</p></li>
         </ol>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="wrap split">
-        <header class="section__head">
-          <p class="label">About</p>
+    <section id="about" class="section section--alt">
+      <div class="wrap about">
+        <div class="about__intro">
+          <p class="label">04 / About</p>
           <h2>Build. Test. Ship.</h2>
-        </header>
-        <div class="about">
-          <p>I'm a full-stack developer and Computer Science student at E-JUST in Alexandria, Egypt, graduating in December 2027. I build business apps for the Egyptian and Arabic-speaking market: an accounting and ETA e-invoicing system for a tax firm, a pipeline that turns financial-statement PDFs into clean data, and a bilingual finance app in daily use since September 2026.</p>
+          <p>I'm a full-stack developer and Computer Science student at E-JUST in Alexandria, Egypt, graduating in December 2027. I build business apps for the Egyptian and Arabic-speaking market, like an accounting and ETA e-invoicing system for a tax firm and a bilingual finance app in daily use since September 2026.</p>
           <p>Testing is how I make sure they hold up: more than 3,500 automated tests across my projects, including red-team suites that try to break access control on purpose. I use AI coding tools like Claude Code to move faster, while owning the architecture, the decisions and the quality.</p>
-
-          <dl class="facts">
-            <div><dt>Languages</dt><dd>TypeScript, JavaScript, SQL, Python, C++, Dart, HTML/CSS</dd></div>
-            <div><dt>Front end</dt><dd>React, Vite, Tailwind CSS, TanStack Query, offline-first PWAs, right-to-left (Arabic) interfaces</dd></div>
-            <div><dt>Back end and data</dt><dd>Supabase (Postgres, row-level security, Edge Functions, Realtime), Django, FastAPI, Cloudflare Workers, Node.js, database migrations</dd></div>
-            <div><dt>Data and automation</dt><dd>Python, Pydantic, PDF extraction (pdfplumber), Tesseract OCR, Arabic text processing, ETA e-invoicing API</dd></div>
-            <div><dt>Design</dt><dd>Figma: wireframes, prototypes and handing designs to code</dd></div>
-            <div><dt>Testing and DevOps</dt><dd>Vitest, pgTAP, Testing Library, pytest, Django test suite, red-team security tests, GitHub Actions CI/CD, Git</dd></div>
-            <div><dt>Publication</dt><dd>Co-author, "AraBIRD: A Modern Standard Arabic Adaptation of BIRD for Text-to-SQL over English Schemas," IEEE NILES 2026 (accepted)</dd></div>
-            <div><dt>Training</dt><dd>ITI, iOS Development Intern (Swift), Aug–Sep 2025 · DEPI, Mobile App Development Intern, Apr–Oct 2024</dd></div>
-            <div><dt>Spoken</dt><dd>Arabic (native), English (professional)</dd></div>
-          </dl>
-          <a class="textlink" href="Zeyad_Salem_Resume.pdf" target="_blank" rel="noopener">Download resume (PDF) <span class="arrow" aria-hidden="true">↓</span></a>
+          <a class="btn btn--red" href="Zeyad_Salem_Resume.pdf" target="_blank" rel="noopener">Download resume <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>TypeScript, JavaScript, SQL, Python, C++, Dart, HTML/CSS</dd></div>
+          <div><dt>Front end</dt><dd>React, Vite, Tailwind CSS, TanStack Query, offline-first PWAs, right-to-left (Arabic) interfaces</dd></div>
+          <div><dt>Back end &amp; data</dt><dd>Supabase (Postgres, row-level security, Edge Functions, Realtime), Django, FastAPI, Cloudflare Workers, Node.js, migrations</dd></div>
+          <div><dt>Automation</dt><dd>Python, Pydantic, PDF extraction (pdfplumber), Tesseract OCR, Arabic text processing, ETA e-invoicing API</dd></div>
+          <div><dt>Design</dt><dd>Figma: wireframes, prototypes and handing designs to code</dd></div>
+          <div><dt>Testing &amp; DevOps</dt><dd>Vitest, pgTAP, Testing Library, pytest, Django test suite, red-team security tests, GitHub Actions CI/CD, Git</dd></div>
+          <div><dt>Publication</dt><dd>Co-author, "AraBIRD: A Modern Standard Arabic Adaptation of BIRD for Text-to-SQL over English Schemas," IEEE NILES 2026 (accepted)</dd></div>
+          <div><dt>Training</dt><dd>ITI, iOS Development Intern (Swift), Aug–Sep 2025 · DEPI, Mobile App Development Intern, Apr–Oct 2024</dd></div>
+          <div><dt>Spoken</dt><dd>Arabic (native), English (professional)</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="wrap">
-        <p class="label">Contact</p>
-        <h2 class="contact__title">Have an app to build? Let's talk.</h2>
-
-        <div class="contact__grid">
-          <div class="contact__card">
-            <p class="contact__kind">Email</p>
-            <p class="contact__value" id="email-address">zeyadmosalem@gmail.com</p>
-            <div class="actions">
-              <a class="pill pill--dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zeyadmosalem@gmail.com&amp;su=Hello%20Zeyad" target="_blank" rel="noopener">Write in Gmail <span class="arrow" aria-hidden="true">↗</span></a>
-              <a class="pill" href="mailto:zeyadmosalem@gmail.com?subject=Hello%20Zeyad">Mail app</a>
-              <button class="pill" type="button" data-copy="zeyadmosalem@gmail.com"><span data-copy-label>Copy</span></button>
-            </div>
-          </div>
-          <div class="contact__card">
-            <p class="contact__kind">LinkedIn</p>
-            <p class="contact__value">in/zeyadmosalem</p>
-            <div class="actions">
-              <a class="pill pill--dark" href="https://www.linkedin.com/in/zeyadmosalem/" target="_blank" rel="noopener">Open my profile <span class="arrow" aria-hidden="true">↗</span></a>
-            </div>
-            <p class="contact__note">Message me from my profile, or send a connection request with a note.</p>
-          </div>
+        <p class="label">05 / Contact</p>
+        <h2 class="contact__title">Have an app to build?<br /><span>Let's talk.</span></h2>
+        <button class="contact__email" type="button" data-copy="zeyadmosalem@gmail.com">
+          <span>zeyadmosalem@gmail.com</span>
+          <small data-copy-label>Click to copy</small>
+        </button>
+        <div class="actions actions--center">
+          <a class="btn btn--red" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zeyadmosalem@gmail.com&amp;su=Hello%20Zeyad" target="_blank" rel="noopener">Write in Gmail <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="mailto:zeyadmosalem@gmail.com?subject=Hello%20Zeyad">Mail app</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/zeyadmosalem/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
+        <p class="contact__note">Remote freelance or part-time, up to 30 hours a week, with 5+ hours of overlap with US Pacific time.</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__inner">
-      <p class="footer__brand"><img class="px" src="assets/skull-px.png" alt="" width="20" height="20" />© <span id="year">2026</span> Zeyad M. Salem</p>
-      <nav class="footer__links" aria-label="Elsewhere">
-        <a href="https://github.com/Zeyadmosalem" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/zeyadmosalem/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/Zeyadmosalem/portfolio" target="_blank" rel="noopener">Source for this site</a>
-      </nav>
+    <div class="wrap">
+      <p class="footer__giant" aria-hidden="true">ZEYAD SALEM</p>
+      <div class="footer__inner">
+        <p class="footer__brand"><img class="px" src="assets/skull-px.png" alt="" width="20" height="20" />© <span id="year">2026</span> Zeyad M. Salem</p>
+        <nav class="footer__links" aria-label="Elsewhere">
+          <a href="https://github.com/Zeyadmosalem" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zeyadmosalem/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Zeyadmosalem/portfolio" target="_blank" rel="noopener">Source for this site</a>
+        </nav>
+      </div>
     </div>
   </footer>
 
+  <dialog class="lightbox" aria-label="Screenshot viewer">
+    <img alt="" />
+    <p class="lightbox__cap"></p>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous screenshot">←</button>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="Next screenshot">→</button>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Close">✕</button>
+  </dialog>
+
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="vendor/jquery-3.7.1.min.js"></script>
-  <script src="vendor/glisse/glisse.js"></script>
-  <script src="script.js?v=4"></script>
-  <script type="module" src="fx.js?v=4"></script>
+  <script src="script.js?v=6"></script>
+  <script type="module" src="fx.js?v=6"></script>
 </body>
 </html>
