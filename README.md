@@ -35,7 +35,7 @@ Zeyad_Salem_Resume.pdf     resume linked from the About section
 assets/
   skull-px.png             32×32 pixel skull logo (scaled up with image-rendering: pixelated)
   favicon-*.png            favicons and the apple-touch icon
-  apps/                    NC Spark screenshots and the Samboza icon
+  apps/                    Spark screenshots and the Samboza icon
 vendor/
   pixelfx/                 esbuild bundle of pixelfx + its LICENSE and NOTICE
 ```
@@ -87,7 +87,7 @@ Each frame is composited with a transparent background and drawn to a low-resolu
 
 ### 6. Screenshot viewer
 
-Screenshots open in a native `<dialog>`: buttons carry `data-lightbox="ncspark"` and `data-index`, so each app's shots form one gallery with arrow keys, a caption with a counter, Esc to close and a click outside to close.
+Screenshots open in a native `<dialog>`: buttons carry `data-lightbox="spark"` and `data-index`, so each app's shots form one gallery with arrow keys, a caption with a counter, Esc to close and a click outside to close.
 
 ### 7. Contact that always works
 

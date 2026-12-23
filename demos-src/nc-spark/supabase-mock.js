@@ -623,7 +623,7 @@ function makeChannel(name) {
 
 const blobs = new Map();
 const DEMO_FILE = 'data:text/plain;charset=utf-8,' + encodeURIComponent(
-  'NC Spark demo file.\n\nIn the real app this is a private file served by a short-lived signed URL.');
+  'Spark demo file.\n\nIn the real app this is a private file served by a short-lived signed URL.');
 function storageBucket(bucket) {
   return {
     async upload(path, file) {
