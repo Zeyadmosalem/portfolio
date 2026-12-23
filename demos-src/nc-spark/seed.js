@@ -1,5 +1,5 @@
 /*
- * Mock data for the NC Spark portfolio demo. Every person, company and email
+ * Mock data for the Spark portfolio demo. Every person, company and email
  * address here is invented; the .example domain cannot receive mail.
  */
 const DAY = 86400000;
